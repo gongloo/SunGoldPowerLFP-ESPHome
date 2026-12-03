@@ -29,7 +29,7 @@ captive_portal:
 
 improv_serial:
 
-esp32_improv:
+improv_ble:
   authorizer: none
 
 logger:
@@ -42,6 +42,7 @@ api:
 
 web_server:
   version: 3
+  ota: false
 
 light:
   - platform: status_led
